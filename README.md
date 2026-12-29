@@ -14,7 +14,7 @@
 QA engineer with **5+ years** of manual and automation testing across **fintech, digital payments, e-commerce, and AI computer vision** platforms.
 
 - 🔭 Currently a **Senior Software Quality Assurance Engineer at ThingTrax**, testing AI-based vision quality inspection and IIoT systems, including edge AI releases on **NVIDIA DeepStream**
-- 🧪 Building test automation with **Playwright (Python)**, **pytest**, Cypress, and Selenium
+- 🧪 Building test automation with **Playwright (Python)** and **pytest**; used Selenium and Cypress in previous roles
 - 🤖 Using AI agents (**Codex, Claude**) to support QA work: test case drafting, Azure DevOps ticket tracking, and test reports
 - 🏦 Experienced in testing **banking and payment integrations**: JS Bank, NRSP, JazzCash, PayFast, 1LINK, and Raast (IBFT, bulk transfers, settlements)
 - 🌱 Learning more about AI model validation, edge AI, and agentic testing
@@ -35,7 +35,8 @@ QA engineer with **5+ years** of manual and automation testing across **fintech,
 ## Highlights
 
 - ✅ Executed about **1,800 regression tests** for a major AI vision platform release, reaching a **99% pass rate** before release
-- ⚡ Improved regression testing efficiency by **40%** with Selenium and Cypress automation
+- 🎭 Building a **Playwright (Python)** and **pytest** automation framework in my current role
+- ⚡ Improved regression testing efficiency by **40%** with Selenium and Cypress automation at MYTM
 - 🐞 Reduced defect resolution time by **25%** through better Jira triage
 
 ---
