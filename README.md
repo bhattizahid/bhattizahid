@@ -21,6 +21,17 @@ QA engineer with **5+ years** of manual and automation testing across **fintech,
 
 ---
 
+## Featured Projects
+
+| Project | What it shows | Tech |
+| --- | --- | --- |
+| [Playwright Python Framework](https://github.com/bhattizahid/playwright-python-pytest-framework) | UI automation with Page Object Model, Allure reports, parallel runs, and CI | Playwright, Python, pytest, GitHub Actions |
+| [API Testing Suite](https://github.com/bhattizahid/api-testing-pytest-requests) | REST API CRUD, auth, and negative tests with JSON schema checks | pytest, Requests, Postman, Newman |
+| [Cypress TypeScript E2E](https://github.com/bhattizahid/cypress-typescript-e2e) | End-to-end tests with custom commands, stubs, and API checks | Cypress, TypeScript |
+| [QA Test Documentation](https://github.com/bhattizahid/qa-test-documentation) | Test plan, 26 test cases, bug report template, and release checklists | Manual testing, STLC |
+
+---
+
 ## Highlights
 
 - ✅ Executed about **1,800 regression tests** for a major AI vision platform release, reaching a **99% pass rate** before release
@@ -80,17 +91,6 @@ QA engineer with **5+ years** of manual and automation testing across **fintech,
 | **Fintech & Payments** | Digital wallets, IBFT, bill payments, bulk disbursements, settlements, payment gateways |
 | **Web & Mobile** | Functional, regression, smoke, cross-browser, Android/iOS, UAT, post-release validation |
 | **API & Performance** | REST APIs with Postman, load tests with JMeter |
-
----
-
-## Featured Projects
-
-| Project | What it shows | Tech |
-| --- | --- | --- |
-| [Playwright Python Framework](https://github.com/bhattizahid/playwright-python-pytest-framework) | UI automation with Page Object Model, Allure reports, parallel runs, and CI | Playwright, Python, pytest, GitHub Actions |
-| [API Testing Suite](https://github.com/bhattizahid/api-testing-pytest-requests) | REST API CRUD, auth, and negative tests with JSON schema checks | pytest, Requests, Postman, Newman |
-| [Cypress TypeScript E2E](https://github.com/bhattizahid/cypress-typescript-e2e) | End-to-end tests with custom commands, stubs, and API checks | Cypress, TypeScript |
-| [QA Test Documentation](https://github.com/bhattizahid/qa-test-documentation) | Test plan, 26 test cases, bug report template, and release checklists | Manual testing, STLC |
 
 ---
 
