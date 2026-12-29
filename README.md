@@ -36,7 +36,7 @@ QA engineer with **5+ years** of manual and automation testing across **fintech,
 
 - ✅ Executed about **1,800 regression tests** for a major AI vision platform release, reaching a **99% pass rate** before release
 - 🎭 Building a **Playwright (Python)** and **pytest** automation framework in my current role
-- ⚡ Improved regression testing efficiency by **40%** with Selenium and Cypress automation at MYTM
+- ⚡ Improved regression testing efficiency by **40%** using Selenium and Cypress at MYTM and Barq Fintech
 - 🐞 Reduced defect resolution time by **25%** through better Jira triage
 
 ---
